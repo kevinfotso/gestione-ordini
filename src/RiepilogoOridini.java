@@ -12,6 +12,7 @@ public class RiepilogoOridini {
     public BigDecimal getSommaTotal() {return sommaTotal;}
     public int getConteggioPagati() {return conteggioPagati;}
 
+@Override
     public String toString(){
         return "RiepilogoOrdini{sommaTotale=" + sommaTotal + ", conteggioPagati=" + conteggioPagati + "}";
     }
